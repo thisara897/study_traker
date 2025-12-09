@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Study Tracker</string>
+    <string name="timer_default">00:00:00</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="reset">Reset</string>
+    <string name="min_10">10 Min</string>
+    <string name="min_20">20 Min</string>
+    <string name="min_30">30 Min</string>
+    <string name="min_40">40 Min</string>
+</resources>
