@@ -1,5 +1,6 @@
 package com.example.myapplication;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.os.CountDownTimer;
 import android.os.Handler;
@@ -23,7 +24,7 @@ import java.util.Locale;
 public class MainActivity extends AppCompatActivity {
 
     private TextView timerTextView;
-    private Button btnStart, btnPause, btnReset;
+    private Button btnStart, btnPause, btnReset, btnStudyProgress;
     private Button btn10min, btn20min, btn30min, btn40min;
     private Switch toggleTheme;
 
@@ -70,6 +71,7 @@ public class MainActivity extends AppCompatActivity {
         btnStart = findViewById(R.id.btnStart);
         btnPause = findViewById(R.id.btnPause);
         btnReset = findViewById(R.id.btnReset);
+        btnStudyProgress = findViewById(R.id.btnStudyProgress);
         
         btn10min = findViewById(R.id.btn10min);
         btn20min = findViewById(R.id.btn20min);
@@ -153,6 +155,11 @@ public class MainActivity extends AppCompatActivity {
             stopTimer();
             isCountdown = false;
             timerTextView.setText(getString(R.string.timer_default));
+        });
+
+        btnStudyProgress.setOnClickListener(view -> {
+            Intent intent = new Intent(MainActivity.this, StudyProgressActivity.class);
+            startActivity(intent);
         });
 
         updateButtons();
